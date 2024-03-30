@@ -5,6 +5,6 @@ Ideas for future updates:
 -Incorporate a GUI
 
 Technical coding updates (FOR DEVELOPER):
-- use switch statement
+- Replace IF with SWITCH statement
 - GUI
 - Fix timeout bug/ allow app to rejoin stream automatically if disconnect or show popup saying it has disconnected
